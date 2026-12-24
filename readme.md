@@ -27,6 +27,7 @@ A curated list of open finance and open banking resources.
 
 * [EODData](http://eoddata.com/default.aspx) is a database of end of day historical data at an affordable price
 * [Quandl](https://www.quandl.com/) delivers free and premium financial, economic, and alternative data from hundreds of sources via their website, API, or directly into dozens of tools
+* [AI K-Stock Data](https://aikstockdata.com) provides free end-of-day Korean equities data (KOSPI/KOSDAQ/KONEX T+1 confirmed closes, DART disclosure timestamps, quarterly earnings) via API/CSV and a remote MCP server, no API key or signup
 
 
 ## Specifications
